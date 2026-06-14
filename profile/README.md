@@ -14,11 +14,12 @@ Transform businesses through AI, automation, and modern software engineering.
 ## Tech Stack
 - React / Next.js
 - FastAPI
+- NestJs
 - Python
 - AWS
 - Docker
-- PostgreSQL
+- DynamoDB
 
-🌐 Website: https://sviara.ai
-📧 Contact: hello@sviara.ai
+🌐 Website: https://sviara.com
+📧 Contact: support@sviara.com
 🔗 LinkedIn: https://linkedin.com/company/sviara
